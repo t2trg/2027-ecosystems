@@ -2,7 +2,11 @@
 
 T2TRG Online Interim Meeting
 
-Theme: News from ecosystems that we could use
+The theme of this interim is to have a look again at evolving IoT ecosystems.
+Do new developments both in standards and in general practice provide input for T2TRG work?
+Would T2TRG work feed in well to the work in the specific ecosystems?
+Obviously, we cannot cover this subject exhaustively in one meeting;
+we might want to pick up further ecosystems in later interim meetings.
 
 ## Logistics
 
@@ -19,12 +23,6 @@ join; an [IETF datatracker account](https://datatracker.ietf.org/) is
 required to access the web conferencing system "meetecho".
 
 ## Draft Agenda
-
-The theme of this interim is to have a look again at evolving IoT ecosystems.
-Do new developments both in standards and in general practice provide input for T2TRG work?
-Would T2TRG work feed in well to the work in the specific ecosystems?
-Obviously, we cannot cover this subject exhaustively in one meeting;
-we might want to pick up further ecosystems in later interim meetings.
 
 Please contact the [chairs][] with questions or comments, including
 suggestions for presentation and discussion slots at future meetings.
