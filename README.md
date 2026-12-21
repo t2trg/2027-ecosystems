@@ -11,9 +11,9 @@ we might want to pick up further ecosystems in later interim meetings.
 ## Logistics
 
 **Time:** Tuesday, January 26th, 16:00 UTC<br>
-(60 minutes)
+(90 minutes)
 
-icalendar entry: TBD
+icalendar entry: <https://datatracker.ietf.org/meeting/interim-2027-t2trg-01/sessions/t2trg.ics>
 
 Local time in various locations:<br>
 <https://www.timeanddate.com/worldclock/fixedtime.html?msg=T2TRG+Online+Interim+Meeting&iso=20270126T18&p1=101&ah=1&am=30>
